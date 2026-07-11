@@ -1,43 +1,47 @@
-# Hi there, I'm Aashish! 👋 
+# Hi, I'm Aashish Katwal 👋
 
 ### 🚀 About Me
-- 🎓 **Current Status:** Cyber Security Student learning the ropes of software security and defensive engineering.
-- 🎯 **Current Focus:** Transitioning from passive classroom theory to active hands-on building.
-- 💡 **My Philosophy:** You cannot secure what you do not understand. I am mastering how to build applications so I can learn how to protect them properly.
-- 💭 **Motto:** Learning my days, one commit at a time.
+I am a dedicated **Cyber Security Student** actively bridging the gap between academic theory and practical software engineering. My current technical focus is mastering application lifecycles and backend architectures to build, audit, and defend web environments effectively. 
+
+- 🎓 **Focus:** Software Security, Backend Architecture, and Network Interception.
+- 🎯 **Current Objective:** Developing modular, logic-driven scripts and framework deployments.
+- 💼 **Professional Stance:** Believer in the principle that you cannot effectively secure what you do not fundamentally understand.
 
 ---
 
-### 🛠️ Tech Stack & Tools I'm Exploring
+### 🛠️ Tech Stack & Core Competencies
 
-#### 💻 Programming & Backend
-- **Languages:** Python (Core logic & scripting)
-- **Web Frameworks:** Django (Learning lifecycle & architecture)
+#### 💻 Programming & Backend Development
+![Python](https://shields.io)
+![Django](https://shields.io)
 
-#### 🌐 Web Foundations
-- **Frontend:** HTML5 / CSS3 / Basic JavaScript
-- **Protocols:** HTTP Request/Response flow, Session Management
+#### 🌐 Web Foundations & Communication
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
 
-#### 🛡️ Security & Environment (Upcoming)
-- **Tools:** Burp Suite Community Edition, Linux CLI, Git/GitHub
-- **Platforms:** PortSwigger Web Security Academy, OverTheWire (Bandit)
-
----
-
-### 📂 Active Repositories
-* 🐍 **[Python-Logic-Projects](https://github.com):** My playground for understanding how core logic is implemented across standalone Python scripts.
+#### 🛡️ Security Tools & Environments (Active Learning)
+![Burp Suite](https://shields.io)
+![Linux CLI](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 ---
 
-### 📈 Profile Stats
-*(Note: These dynamic cards will automatically track your GitHub activity!)*
+### 📂 Practical Engineering Staging
 
-![Aashish's GitHub Stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+* 🐍 **[Python-Logic-Projects](https://github.com):** Active tracking repository dedicated to understanding implementation logic, data parsing, and standalone functional scripts.
 
 ---
 
-### 📫 Connect With Me
+### 📈 Activity Metrics
+
+<p align="left">
+  <img src="https://vercel.app" alt="Aashish's GitHub Stats" height="160" />
+  <img src="https://vercel.app" alt="Top Languages" height="160" />
+</p>
+
+---
+
+### 📩 Contact
 - **GitHub:** [@SecureCodeLab](https://github.com)
-
-*"The best way to predict the future is to code it securely."*
