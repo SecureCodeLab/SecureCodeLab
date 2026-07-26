@@ -1,47 +1,114 @@
 # Hi, I'm Aashish Katwal 👋
 
-### 🚀 About Me
-I am a dedicated **Cyber Security Student** actively bridging the gap between academic theory and practical software engineering. My current technical focus is mastering application lifecycles and backend architectures to build, audit, and defend web environments effectively. 
+### Cyber Security Student | Backend Developer | Aspiring Application Security Engineer
 
-- 🎓 **Focus:** Software Security, Backend Architecture, and Network Interception.
-- 🎯 **Current Objective:** Developing modular, logic-driven scripts and framework deployments.
-- 💼 **Professional Stance:** Believer in the principle that you cannot effectively secure what you do not fundamentally understand.
+I enjoy building software to better understand how it works—and ultimately, how to secure it.
 
----
+My current learning journey focuses on **backend development**, **secure web applications**, and **DevSecOps fundamentals**. I believe that understanding software architecture is essential before attempting to secure it.
 
-### 🛠️ Tech Stack & Core Competencies
-
-#### 💻 Programming & Backend Development
-![Python](https://shields.io)
-![Django](https://shields.io)
-
-#### 🌐 Web Foundations & Communication
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
-#### 🛡️ Security Tools & Environments (Active Learning)
-![Burp Suite](https://shields.io)
-![Linux CLI](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+> *"You can't effectively secure what you don't fundamentally understand."*
 
 ---
 
-### 📂 Practical Engineering Staging
+# 🚀 Current Focus
 
-* 🐍 **[Python-Logic-Projects](https://github.com):** Active tracking repository dedicated to understanding implementation logic, data parsing, and standalone functional scripts.
+- 🌐 Backend Development with Django
+- 🐍 Python Programming
+- 🔒 Application Security (OWASP Top 10)
+- ⚙️ DevSecOps Fundamentals
+- 🐧 Linux & Command Line
+- 🌍 Web Technologies
+- 🔍 HTTP, APIs & Authentication
 
 ---
 
-### 📈 Activity Metrics
+# 🛠 Languages & Technologies
 
-<p align="left">
-  <img src="https://vercel.app" alt="Aashish's GitHub Stats" height="160" />
-  <img src="https://vercel.app" alt="Top Languages" height="160" />
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js,bash" />
+</p>
+
+### Backend & Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,nodejs" />
+</p>
+
+> Currently focusing on Django. Node.js is included for basic ecosystem familiarity.
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman" />
+</p>
+
+### Currently Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=kubernetes,githubactions" />
+</p>
+
+### Security
+
+- Burp Suite
+- OWASP Top 10
+- Secure Coding
+- Web Application Testing
+- Linux Environment
+
+---
+
+# 📂 Featured Repositories
+
+### 🐍 Python Logic Projects
+
+Logic-building exercises and small Python applications.
+
+### 🌐 Frontend
+
+HTML, CSS and JavaScript projects used to strengthen frontend fundamentals before moving into Django.
+
+### 🚧 Upcoming
+
+- Django Projects
+- Django REST Framework
+- Authentication Systems
+- Secure Login System
+- DevSecOps Labs
+- Application Security Labs
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SecureCodeLab&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SecureCodeLab&layout=compact&theme=github_dark&hide_border=true"/>
+
 </p>
 
 ---
 
-### 📩 Contact
-- **GitHub:** [@SecureCodeLab](https://github.com)
+# 🎯 2026 Goals
+
+- Build production-ready Django applications
+- Learn Docker & Kubernetes
+- Study Application Security in depth
+- Practice Secure Code Review
+- Learn CI/CD pipelines
+- Build DevSecOps projects
+- Contribute to Open Source
+
+---
+
+# 📫 Connect
+
+- GitHub: https://github.com/SecureCodeLab
+
+---
+
+⭐ *Always learning. Always building. Always improving.*
