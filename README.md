@@ -84,23 +84,21 @@ HTML, CSS and JavaScript projects used to strengthen frontend fundamentals befor
 # 📊 GitHub Stats
 
 <p align="center">
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SecureCodeLab&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SecureCodeLab&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SecureCodeLab&layout=compact&theme=github_dark&hide_border=true"/>
-
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SecureCodeLab&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
-
 ---
 
-# 🎯 2026 Goals
+# 🚀 Current Focus
 
 - Build production-ready Django applications
 - Learn Docker & Kubernetes
 - Study Application Security in depth
-- Practice Secure Code Review
-- Learn CI/CD pipelines
-- Build DevSecOps projects
+- Practice Secure Code Reviews
+- Build CI/CD pipelines
+- Create DevSecOps projects
+- Learn OWASP Top 10 practically
 - Contribute to Open Source
 
 ---
