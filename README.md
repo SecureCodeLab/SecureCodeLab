@@ -1,10 +1,10 @@
 # Hi, I'm Aashish Katwal 👋
 
-### Cyber Security Student | Backend Developer | Aspiring Application Security Engineer
+### Cyber Security Student | Aspiring Backend Developer & DevSecOps Engineer
 
-I enjoy building software to better understand how it works—and ultimately, how to secure it.
+I am a Cyber Security and Digital Forensics student passionate about backend development, secure software engineering, and DevSecOps.
 
-My current learning journey focuses on **backend development**, **secure web applications**, and **DevSecOps fundamentals**. I believe that understanding software architecture is essential before attempting to secure it.
+My goal is to understand how software is designed, built, deployed, and secured throughout its entire lifecycle. I enjoy learning by building practical projects while strengthening my knowledge of secure development practices and modern DevSecOps workflows.
 
 > *"You can't effectively secure what you don't fundamentally understand."*
 
@@ -14,7 +14,7 @@ My current learning journey focuses on **backend development**, **secure web app
 
 - 🌐 Backend Development with Django
 - 🐍 Python Programming
-- 🔒 Application Security (OWASP Top 10)
+- 🔒 Secure Coding & OWASP Top 10
 - ⚙️ DevSecOps Fundamentals
 - 🐧 Linux & Command Line
 - 🌍 Web Technologies
@@ -22,41 +22,49 @@ My current learning journey focuses on **backend development**, **secure web app
 
 ---
 
-# 🛠 Languages & Technologies
-
-### Languages
+# 🛠 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js,bash" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,bash" />
 </p>
 
-### Backend & Frameworks
+---
+
+# ⚙️ Technologies & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=django,nodejs" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,django,docker,postman" />
 </p>
 
-> Currently focusing on Django. Node.js is included for basic ecosystem familiarity.
+> **Current Focus:** Django • Docker • Secure Backend Development
 
-### Tools
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman" />
-</p>
+# 📚 Learning Roadmap
 
-### Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=kubernetes,githubactions" />
-</p>
-
-### Security
-
-- Burp Suite
-- OWASP Top 10
-- Secure Coding
-- Web Application Testing
-- Linux Environment
+```text
+Python
+    ↓
+Frontend Fundamentals
+    ↓
+Backend Development (Django)
+    ↓
+Linux & Networking
+    ↓
+HTTP, APIs & Authentication
+    ↓
+Secure Coding & OWASP Top 10
+    ↓
+Docker
+    ↓
+GitHub Actions
+    ↓
+Kubernetes
+    ↓
+Cloud Fundamentals
+    ↓
+DevSecOps
+```
 
 ---
 
@@ -64,49 +72,50 @@ My current learning journey focuses on **backend development**, **secure web app
 
 ### 🐍 Python Logic Projects
 
-Logic-building exercises and small Python applications.
+Python fundamentals, problem-solving exercises, and practical security-related utilities.
 
-### 🌐 Frontend
+### 🌐 Frontend Projects
 
-HTML, CSS and JavaScript projects used to strengthen frontend fundamentals before moving into Django.
+Projects built with HTML, CSS, and JavaScript to strengthen frontend fundamentals before transitioning into backend development.
 
 ### 🚧 Upcoming
 
 - Django Projects
-- Django REST Framework
-- Authentication Systems
-- Secure Login System
+- REST API Projects
+- Secure Authentication Systems
+- Dockerized Applications
+- CI/CD Pipelines
 - DevSecOps Labs
-- Application Security Labs
+
+---
+
+# 🎯 Current Goals
+
+- Build production-ready Django applications
+- Learn secure backend development
+- Practice OWASP Top 10 vulnerabilities
+- Containerize applications with Docker
+- Build CI/CD pipelines
+- Learn Kubernetes fundamentals
+- Contribute to Open Source
 
 ---
 
 # 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SecureCodeLab&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SecureCodeLab&show_icons=true&theme=github_dark&hide_border=true"/>
 
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SecureCodeLab&layout=compact&theme=github_dark&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SecureCodeLab&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
----
-
-# 🚀 Current Focus
-
-- Build production-ready Django applications
-- Learn Docker & Kubernetes
-- Study Application Security in depth
-- Practice Secure Code Reviews
-- Build CI/CD pipelines
-- Create DevSecOps projects
-- Learn OWASP Top 10 practically
-- Contribute to Open Source
 
 ---
 
 # 📫 Connect
 
 - GitHub: https://github.com/SecureCodeLab
+- LinkedIn: *(Coming Soon)*
 
 ---
 
-⭐ *Always learning. Always building. Always improving.*
+⭐ **Always learning. Always building. Always improving.**
