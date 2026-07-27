@@ -50,8 +50,6 @@ I enjoy building practical projects to understand how modern applications are de
   <img src="https://skillicons.dev/icons?i=docker" />
 </p>
 
-> Currently exploring containerization and modern DevOps practices.
-
 ---
 
 # 🔐 Areas of Interest
