@@ -30,8 +30,6 @@ I enjoy building practical projects to understand how modern applications are de
   <img src="https://skillicons.dev/icons?i=django" />
 </p>
 
-> Currently learning Django to build secure backend applications.
-
 ## 🛠 Development Tools
 
 <p>
