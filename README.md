@@ -36,7 +36,7 @@ My goal is to understand how software is designed, built, deployed, and secured 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,django,docker,postman" />
 </p>
 
-> **Current Focus:** Django • Docker • Secure Backend Development
+> **Major Focus:** Django • Docker • Secure Backend Development • CI/CD
 
 ---
 
