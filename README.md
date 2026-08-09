@@ -8,21 +8,30 @@ I am a final-year Cybersecurity undergraduate student at ISMT (University of Sun
 ## 🛠️ Tech Stack & Skills
 
 ### 🐍 Backend & Logic
-* **Master Language:** Python (Django REST Framework, Flask, Security Scripting)
-* **Automation:** Bash / Shell Scripting
-* **Databases:** PostgreSQL, SQLite
+![Python](https://shields.io)
+![Django](https://shields.io)
+![Flask](https://shields.io)
+![Bash](https://shields.io)
+![PostgreSQL](https://shields.io)
 
 ### 🛡️ AppSec & DevSecOps
-* **CI/CD Platforms:** GitHub Actions
-* **Containerization:** Docker, Docker Compose
-* **Static Analysis (SAST):** Bandit (Python)
-* **SCA & Dependency Checking:** Snyk, Safety
-* **Secret Management:** TruffleHog, GitLeaks
-* **Infrastructure Scanning:** Trivy
+![GitHub Actions](https://shields.io)
+![Docker](https://shields.io)
+![Snyk](https://shields.io)
 
 ### ☁️ Cloud & Infrastructure
-* **Infrastructure as Code (IaC):** Terraform
-* **Cloud Providers:** AWS (S3, EC2, IAM basics)
+![AWS](https://shields.io)
+![Terraform](https://shields.io)
+
+---
+
+## 📊 Live GitHub Metrics
+These real-time metrics dynamically track code output, language metrics, and repository commits:
+
+<p align="left">
+<img height="180em" src="https://vercel.app" />
+<img height="180em" src="https://vercel.app" />
+</p>
 
 ---
 
